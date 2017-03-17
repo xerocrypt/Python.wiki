@@ -9,7 +9,7 @@ Developed in Python, using the curses API, the XeroDrive data erasure and recove
 ## Usage
 1. Ensure the correct name of the target volume has been determined before running the program.
 2. As root, cd to the directory containing the XeroDrive executable, and use the following to run:
-# ./XeroDrive
+`#./XeroDrive`
 
 
 ## Data Erasure
