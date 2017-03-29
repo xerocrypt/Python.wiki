@@ -1,0 +1,1 @@
+Interface for SQLite3. Used this because it's an embedded database that could be included with the application. No external data source is needed.
