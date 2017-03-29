@@ -1,0 +1,1 @@
+Used for hashing text input or files.
