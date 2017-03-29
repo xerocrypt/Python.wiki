@@ -3,7 +3,9 @@ The following can be imported:
 * model
 
 For example:
+
 `import PythonCard`
+
 `from PythonCard import model`
 
 The GUI element position, sizes and colours are defined in the associated _.rsrc.py_ source file.
