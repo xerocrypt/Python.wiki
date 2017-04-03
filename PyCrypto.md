@@ -35,6 +35,7 @@ In order to use a more secure cipher block chaining mode, we need to specify a r
 `desInstance2.decrypt(cipher_text)`
 
 
+## Using PyCrypto for Public Key Encryption
 PyCrypto could also be used for public key cryptography operations. First, we could use it to generate a private key from which the public key could also be derived:
 
 `from Crypto.PublicKey import RSA`
