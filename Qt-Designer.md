@@ -13,7 +13,7 @@ When the application interface layout is created, it's saved as a _.ui_ file. Th
 
 `$pyuic4 -x myFirstForm.ui -o myform.py`
 
-The '_-x_' option creates the output as an executable file, and running _myform.py_ gives us a Qt application:
+The '_-x_' option creates the output as an executable file, and running _myform.py_ gives us a Qt application.
 
 
 ## Coding the Events and Event Handlers
